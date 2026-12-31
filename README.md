@@ -1,6 +1,6 @@
 # Gaia
 
-A mixed reality planner for PICO OS 6 headsets that shows your homestead, life size, on your own land. Place raised beds, fruit trees, a chicken coop or a greenhouse, and walk around them before you dig a single hole.
+A mixed reality planner made for PICO Vibe Lab that shows your homestead, life size, on your own land. Place raised beds, fruit trees, a chicken coop or a greenhouse, and walk around them before you dig a single hole.
 
 **[Download the latest APK](https://github.com/UayBalam-Studios/Gaia-App/releases/latest)**
 
