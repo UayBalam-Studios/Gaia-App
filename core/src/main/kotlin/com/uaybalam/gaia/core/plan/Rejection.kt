@@ -1,0 +1,21 @@
+package com.uaybalam.gaia.core.plan
+
+enum class Rejection {
+    MAX_ITEMS,
+    OUT_OF_RANGE,
+    UNKNOWN_TYPE,
+    NOT_FOUND,
+    DY_RANGE,
+    NO_BOUNDARY,
+    BOUNDARY_SELF_INTERSECTS,
+    BOUNDARY_TOO_SMALL,
+    BOUNDARY_TOO_LARGE,
+    BOUNDARY_TOO_FEW,
+    BOUNDARY_TOO_MANY,
+    MAX_MEASUREMENTS,
+    MAX_PINS,
+    MARKERS_TOO_CLOSE,
+    MARKERS_TOO_FAR,
+    NAME_INVALID,
+    LABEL_INVALID,
+}
